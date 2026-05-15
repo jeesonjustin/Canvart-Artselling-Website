@@ -1,0 +1,642 @@
+<!doctype html>
+<html>
+<head>
+<title>demo index</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="assets/css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/11.0.2/bootstrap-slider.min.js">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+<link href="https://www.dafontfree.net/embed/b2NyLWEtcmVndWxhciZkYXRhLzMyL28vMTUxODY2L09DUi1BIFJlZ3VsYXIudHRm" rel="stylesheet" type="text/css"/>
+
+	<style>
+		::root{
+			    --bs-font-sans-serif: poppins;
+		}
+	.index_search{
+    margin-top:60px;
+}
+
+.btn:hover{
+    color:white;
+}
+
+.input-text:focus{
+       
+  
+    box-shadow: 0px 0px 0px;
+    border-color:#ABABAB;
+    outline: 0px;
+}
+
+.form-control {
+    border: 1px solid #000000;
+}
+
+</style>
+</head>
+
+<body>
+	
+	<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">CANVART</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+	   <div class="mdq_toggle_btn" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+	  	<label for="check">
+		  <input type="checkbox" id="check"/> 
+		  <span></span>
+		  <span></span>
+		  <span></span>
+    	</label>
+	  </div>
+    <div class="collapse navbar-collapse abc" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="artist.html">Artist</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="artworks.html">Artworks</a>
+        </li>
+		  <li class="nav-item">
+          <a class="nav-link" href="want to buy.html">Want to buy</a>
+        </li>
+		  <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       
+      </ul>
+		<div class="socialmedia"><a><i class="fa fa-shopping-bag" aria-hidden="true"></i></a> <a> <i class="fa fa-user" aria-hidden="true"></i></a></div>
+	
+    </div>
+  </div>
+</nav>
+<section id="banner1">
+	<div>
+	<h1>CANVART</h1>
+	<h6>“Art is not what you see, but what you make others see.” -Degas</h6>
+		<div class="index_btn">
+		<button type="button" >ENQUIRE</button>	
+		</div>
+	</div>
+</section>		
+<section id="sec1">
+	<div class="container index_search justify-content-center">
+	<div class="row" style="padding-top: 30px;">
+
+       <div class="col-md-12">
+           
+           <div class="input-group mb-3">
+  <input type="text" class="form-control input-text" placeholder="search our store" aria-label="Recipient's username" aria-describedby="basic-addon2">
+  <div class="input-group-append">
+    <button class="btn btn-outline-warning btn-lg" style="    background-color: black;
+    border-color:black;" type="button"><i class="fa fa-search"></i></button>
+  </div>
+</div>
+           
+       </div>        
+        
+    </div>
+	</div>
+</section>	
+<section id="sec2">
+<div class="sec2_head">
+	<h2>Featured Artists</h2>
+</div>
+<div class="container">
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" style="margin-left: 30px;">
+  <div class="carousel-indicators slide_index">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="row artist_row">
+			<div class="col-md-2 artist_col">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist1.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist2.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">Bolgum Nagesh Goud</h6>
+					<p class="card-text ">Indian artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist3.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">lynne drexler</h6>
+					<p class="card-text ">American artis</p>
+					
+					<button type="button" class="slider_btn" style="margin-top: 20px ">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist4.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">Leonardo da Vinci</h6>
+					<p class="card-text ">Italian artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist5.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">Pablo Piccaso</h6>
+					<p class="card-text ">Spanish painter</p>
+					
+					<button type="button" class="slider_btn" style="margin-top: 20px ">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist6.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">Claude Monet</h6>
+					<p class="card-text ">French artist</p>
+					
+					<button type="button" class="slider_btn" style="margin-top: 20px ">+Follow</button>
+					</div>
+				</div>
+			</div>
+		</div>
+    </div>
+    <div class="carousel-item">
+      <div class="row artist_row">
+			<div class="col-md-2 artist_col">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist7.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist8.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist1.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist2.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist3.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist4.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+		</div>
+    </div>
+    <div class="carousel-item">
+      <div class="row artist_row">
+			<div class="col-md-2 artist_col">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist5.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist6.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist7.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist8.jpg"  alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist1.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-2 artist_col mdq_artist_row">
+				<div class="card" style="width: 10rem; height: 19rem;">
+					<img class="card-img-top" src="assets/images/artist2.jpg" alt="Card image cap">
+					<div class="card-body slider">
+					<h6 class="card-title">vincent van gogh</h6>
+					<p class="card-text ">Dutch artist</p>
+					
+					<button type="button" class="slider_btn">+Follow</button>
+					</div>
+				</div>
+			</div>
+		</div> 
+    </div>
+  </div>
+  <button class="carousel-control-prev prbtn-slider"  type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next nxbtn-slider"  type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>	
+</div>
+</section>	
+  	<section id="sec3">
+		<div class="sec3_head">
+			<h2>Artworks</h2>
+		</div>	
+		<div class="container">
+			<div class="row">
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art1.png" style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+						<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>STEEVE JOHNSON</h6>
+					<p>Abstract art</p>
+					<p>september 23 2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art2.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>BOLGUM NAGESH GOUD</h6>
+					<p>Metallic Acrylic</p>
+					<p>October 12  2020</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art3.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>LYNNE DREXLER</h6>
+					<p>Metallic Acrylic</p>
+					<p>November 12  2020</p>
+					</div>
+				</div>
+			</div><br><br>
+			<div class="row">
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art4.png" style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>PABLO PICASSO</h6>
+					<p>Guernica</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art5.png" style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>KARI VERMEER</h6>
+					<p>Guernica</p>
+					<p>september 23  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art6.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>REMBRANDT</h6>
+					<p>Christ in the Storm</p>
+					<p>august 13 1633 </p>
+					</div>
+				</div>
+			</div><br><br>
+			<div class="row">
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art7.png" style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>PABLO PICASSO</h6>
+					<p>Modern art</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art8.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>DIEGO VELAZQUEZ</h6>
+					<p>Las Meninas</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art9.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>FRIDA KAHLO</h6>
+					<p>The Broken Column</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+			</div><br><br>
+			<div class="row mdq_indexgallery">
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art10.png" style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>LYNNE DREXLER</h6>
+					<p>rocks</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art11.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>LYNNE DREXLER</h6>
+					<p>brown brake</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+				<div class="col-md-4 index_gallery">
+					<img src="assets/images/art12.png"  style="padding:0px 15px 0px 15px;" alt="df" class="img-fluid image">
+					<div class="overlay">
+							<div class="text">SHOP NOW</div>
+					    </div>
+					<div class="artworks">
+					<h6>PABLO PICASSO</h6>
+					<p>girl with a mandolin</p>
+					<p>july 03  2022</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>	
+	<section id="sec4">
+		<div class="sec4_head">
+			<h3>FEATURED WORKS OF THE MONTH</h3>
+		</div>
+<div class="container-fluid">
+<div id="featuredwork" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators slide_index">
+    <button type="button" data-bs-target="#featuredwork" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#featuredwork" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#featuredwork" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+     	<div class="row">
+			<div class="col-md-4">
+				<img class="card-img-top" src="assets/images/fart1.png" alt="Card image cap">
+			</div>
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart2.png" alt="Card image cap">
+			</div>
+
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart3.png" alt="Card image cap">
+			</div>
+		</div>
+	  </div>
+    <div class="carousel-item">
+      <div class="row">
+			<div class="col-md-4">
+				<img class="card-img-top" src="assets/images/fart4.png" alt="Card image cap">
+			</div>
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart5.png" alt="Card image cap">
+			</div>
+
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart6.png" alt="Card image cap">
+			</div>
+		</div>
+    </div>
+    <div class="carousel-item">
+      <div class="row">
+			<div class="col-md-4">
+				<img class="card-img-top" src="assets/images/fart7.png" alt="Card image cap">
+			</div>
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart8.png" alt="Card image cap">
+			</div>
+
+			<div class="col-md-4 mdq_ftdwrk">
+				<img class="card-img-top" src="assets/images/fart9.png" alt="Card image cap">
+			</div>
+		</div> 
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#featuredwork" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#featuredwork" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>	
+</div>
+
+		<div class="sec4_btn">
+		<button type="button" class="viewmore_btn">View more</button>	
+		</div>
+	</section>
+	<!--<section id="sec5">
+		<div class="container">
+			<div class="row newsletter_form" >
+				<div class="col-md-2 nwsltr_text">
+					<h6><b>Sign up for our newsletter</b></h6>
+				</div>
+				<div class="col-md-8">
+				<form>
+				 	
+					<input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Email address">
+				</form>
+				</div>
+				<div class="col-md-2">
+					<div class="sec5_btn">
+					<button type="button" class="subscribe_btn">SUBSCRIBE</button>	
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+		<section id="footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-2">
+			</div>
+			<div class="col-md-2" >
+				<i class="fa fa-facebook fa-x" aria-hidden="true" style="padding-left: 80px;"></i>
+			</div>
+			<div class="col-md-2">
+				<i class="fa fa-instagram fa-x" aria-hidden="true" style="padding-left: 80px;"></i>
+			</div>
+			<div class="col-md-2">
+				<i class="fa fa-twitter fa-x" aria-hidden="true" style="padding-left: 80px;"></i>
+			</div>
+			<div class="col-md-2">
+				<i class="fa fa-google fa-x" aria-hidden="true" style="padding-left: 80px;"></i>
+			</div>
+			<div class="col-md-2">
+			</div>
+		</div>
+	</div>
+	<div>
+		<hr class="ftr_line">
+		<p class="cpyrt ">Copyright © 2010-2022 canvart  All rights reserved.</p>
+	</div>
+</section>-->
+	
+	<footer>
+	<div class="container ">
+		<div class="row">
+		<div class="col-md-3">
+			</div>
+		<div class="col-md-6">
+			<h6 class="text-center"><b>Sign up for our newsletter</b></h6><br>
+			<form class="d-flex ">
+				
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-dark" type="submit">SUBSCRIBE</button>
+      </form>
+			</div>
+		<div class="col-md-3">
+			</div>
+		
+		
+		
+		</div><br><br>
+		<ul>
+		<li><i class="fa fa-facebook fa-x" aria-hidden="true" ></i></li>
+		<li><i class="fa fa-instagram fa-x" aria-hidden="true" ></i></li>
+			<li><i class="fa fa-twitter fa-x" aria-hidden="true" ></i></li>
+			<li><i class="fa fa-google fa-x" aria-hidden="true" ></i></li>
+		</ul>
+		<br>
+		<hr>
+		<p class=" text-center ">Copyright © 2010-2022 canvart  All rights reserved.</p>
+		</div>
+	
+	
+	</footer>
+	
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	
+</body>
+</html>

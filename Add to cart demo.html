@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/samplestyle.css">
+    <title>Art Gallery</title>
+</head>
+<body>
+    <div class="artwork">
+        <img src="assets/images/ct10.png" alt="Artwork 1" class="artwork-img" data-artwork-id="1">
+        <button class="add-to-cart-btn" data-artwork-id="1">Add to Cart</button>
+    </div>
+    <div class="artwork">
+        <img src="assets/images/ct11.png" alt="Artwork 2" class="artwork-img" data-artwork-id="2">
+        <button class="add-to-cart-btn" data-artwork-id="2">Add to Cart</button>
+    </div>
+    <!-- Add more artwork items here -->
+    <div id="cart">
+        <h2>Cart</h2>
+        <ul id="cart-items">
+            <!-- Cart items will be added here dynamically -->
+        </ul>
+    </div>
+    <script>
+		// Add functionality to add items to the cart
+const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+const cartItemsList = document.getElementById('cart-items');
+
+addToCartButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const artworkId = button.getAttribute('data-artwork-id');
+        const artworkName = `Artwork ${artworkId}`;
+
+        const cartItem = document.createElement('li');
+        cartItem.textContent = artworkName;
+        cartItemsList.appendChild(cartItem);
+    });
+});
+
+	</script>
+</body>
+</html>
